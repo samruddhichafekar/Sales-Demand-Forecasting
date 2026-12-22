@@ -1,0 +1,365 @@
+
+/* =====================================
+   1. GLOBAL STYLING
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f3f6fb;
+    color: #1e293b;
+    min-height: 100vh;
+}
+
+.container-fluid {
+    padding: 25px 35px;
+}
+
+
+/* =====================================
+   2. DASHBOARD HEADER
+===================================== */
+
+.dashboard-header {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.15);
+}
+
+.dashboard-header h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.dashboard-header p {
+    font-size: 15px;
+    color: #dbeafe;
+    margin-bottom: 0;
+}
+
+
+/* =====================================
+   3. KPI CARDS
+===================================== */
+
+.dashboard-card {
+    border: none;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+    transition: all 0.3s ease;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+}
+
+.dashboard-card .card-body {
+    padding: 24px;
+    border-left: 4px solid #2563eb;
+}
+
+.dashboard-card h6 {
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.dashboard-card h3 {
+    color: #172554;
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.dashboard-card small {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+
+/* =====================================
+   4. FILTER SECTION
+===================================== */
+
+.filter-card {
+    border: none;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+}
+
+.filter-card .card-body {
+    padding: 25px;
+}
+
+.filter-card h5 {
+    color: #172554;
+    font-weight: 700;
+}
+
+.form-label {
+    color: #475569;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-select {
+    border: 1px solid #dbe3ef;
+    border-radius: 9px;
+    padding: 11px;
+    color: #334155;
+    background-color: #f8fafc;
+}
+
+.form-select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+
+/* =====================================
+   5. CHART CARDS
+===================================== */
+
+.chart-card {
+    border: none;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+}
+
+.chart-card .card-body {
+    padding: 25px;
+}
+
+.chart-card h5 {
+    color: #172554;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.chart-container {
+    position: relative;
+    width: 100%;
+    height: 380px;
+}
+
+.forecast-chart {
+    height: 450px;
+}
+
+.chart-container canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+
+/* =====================================
+   6. DOWNLOAD BUTTON
+===================================== */
+
+.btn-primary {
+    background: #2563eb;
+    border: none;
+    border-radius: 9px;
+    padding: 12px 28px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.2);
+}
+
+
+/* =====================================
+   7. FOOTER
+===================================== */
+
+footer {
+    padding: 15px;
+    color: #64748b;
+    font-size: 13px;
+    border-top: 1px solid #e2e8f0;
+}
+
+
+/* =====================================
+   8. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+    .container-fluid {
+        padding: 15px;
+    }
+
+    .dashboard-header {
+        padding: 22px;
+    }
+
+    .dashboard-header h2 {
+        font-size: 21px;
+    }
+
+    .dashboard-card h3 {
+        font-size: 21px;
+    }
+
+    .chart-container {
+        height: 300px;
+    }
+
+    .forecast-chart {
+        height: 350px;
+    }
+
+    .chart-card .card-body {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .dashboard-header h2 {
+        font-size: 19px;
+    }
+
+    .dashboard-card .card-body {
+        padding: 18px;
+    }
+
+    .chart-container {
+        height: 260px;
+    }
+
+    .forecast-chart {
+        height: 320px;
+    }
+}
+
+
+/* =====================================
+   FORECAST INSIGHTS SECTION
+===================================== */
+
+.insights-section {
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+.insights-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #243247;
+    margin-bottom: 20px;
+}
+
+/* Insight Cards */
+
+.insight-card {
+    position: relative;
+    padding: 25px 22px;
+    border-radius: 16px;
+    background: #ffffff;
+    border: 1px solid #e8edf5;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    height: 100%;
+    overflow: hidden;
+}
+
+.insight-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.10);
+}
+
+/* Card Top Border */
+
+.insight-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, #4776e6, #8e54e9);
+}
+
+/* Card Labels */
+
+.insight-card h6 {
+    color: #7b8798;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-bottom: 15px;
+}
+
+/* Card Values */
+
+.insight-card h3 {
+    color: #253858;
+    font-size: 27px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Individual Card Colors */
+
+.insight-month::before {
+    background: linear-gradient(90deg, #4776e6, #36d1dc);
+}
+
+.insight-store::before {
+    background: linear-gradient(90deg, #11998e, #38ef7d);
+}
+
+.insight-product::before {
+    background: linear-gradient(90deg, #8e54e9, #4776e6);
+}
+
+.insight-change::before {
+    background: linear-gradient(90deg, #f7971e, #ffd200);
+}
+
+/* Sales Change */
+
+.insight-change h3 {
+    color: #159b72;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    .insights-title {
+        font-size: 21px;
+    }
+
+    .insight-card {
+        padding: 20px;
+    }
+
+    .insight-card h3 {
+        font-size: 23px;
+    }
+}
