@@ -180,7 +180,7 @@ The dashboard allows users to explore predicted sales using interactive filters 
 <img width="1366" height="604" alt="image" src="https://github.com/user-attachments/assets/3f9fe825-c44a-445c-b9d1-d3b2711c5ccc" />
 <img width="1366" height="445" alt="image" src="https://github.com/user-attachments/assets/12e9456f-5a96-4e52-8320-af4e1a269689" />
 <img width="1366" height="626" alt="image" src="https://github.com/user-attachments/assets/642c2203-acc6-4d62-bd84-a962b2258c2b" />
-<img width="1366" height="537" alt="image" src="https://github.com/user-attachments/assets/86cfbfac-5b76-437f-982c-4a105a7bfce3" />
+<img width="1366" height="640" alt="image" src="https://github.com/user-attachments/assets/0c5cc288-76f0-40a5-8c7e-a2def23bdb12" />
 
 
 ## Future Scope
